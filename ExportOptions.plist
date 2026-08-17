@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- 开发签名：仅自己/已注册设备可安装，无需上架审核 -->
+	<key>method</key>
+	<string>development</string>
+	<key>signingStyle</key>
+	<string>manual</string>
+	<!-- 你的 Team ID，例如 XXXXXXXXXX（可在 developer.apple.com 查看） -->
+	<key>teamID</key>
+	<string>YOUR_TEAM_ID</string>
+	<key>stripSwiftSymbols</key>
+	<true/>
+</dict>
+</plist>

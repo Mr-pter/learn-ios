@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Xcode / 构建产物
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.dSYM
+xcuserdata/
+*.xccheckout
+*.moved-aside
+
+# XcodeGen 生成物（.xcodeproj 由 CI 里的 xcodegen 自动生成，无需提交）
+*.xcodeproj/
+
+# Swift Package
+.build/
+.swiftpm/
