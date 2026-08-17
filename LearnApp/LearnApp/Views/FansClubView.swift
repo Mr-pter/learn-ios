@@ -102,7 +102,7 @@ struct FansClubView: View {
             Spacer()
             Text(item.state == 0 ? "未加入" : "已加入")
                 .font(.caption)
-                .foregroundStyle(item.state == 0 ? .secondary : .green)
+                .foregroundStyle(item.state == 0 ? Color.secondary : Color.green)
         }
         .padding()
         .background(RoundedRectangle(cornerRadius: 12).fill(.quaternary))
