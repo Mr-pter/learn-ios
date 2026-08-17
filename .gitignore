@@ -17,3 +17,7 @@ xcuserdata/
 # Swift Package
 .build/
 .swiftpm/
+
+# 临时调试文件
+ci-log.txt
+*.log

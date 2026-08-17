@@ -81,7 +81,7 @@ struct AddStreamerSheet: View {
             try context.save()
             dismiss()
         } catch {
-            error = (error as? LocalizedError)?.errorDescription ?? error.localizedDescription
+            self.error = (error as? LocalizedError)?.errorDescription ?? error.localizedDescription
         }
     }
 }
